@@ -1,0 +1,16 @@
+# Parameters for the smart-home robot nodes.
+# Both nodes read from this file; the launch file passes it to each node.
+
+sensor_simulator:
+  ros__parameters:
+    base_temperature: 22.0   # degrees Celsius, drift centre
+    base_humidity: 45.0      # percent, drift centre
+    base_light: 300.0        # lux, drift centre
+    publish_rate: 1.0        # Hz
+
+monitor:
+  ros__parameters:
+    temp_high: 28.0          # warn above this temperature (C)
+    temp_low: 16.0           # warn below this temperature (C)
+    humidity_high: 70.0      # warn above this humidity (%)
+    light_low: 50.0          # warn below this light level (lux)
